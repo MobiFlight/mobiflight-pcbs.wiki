@@ -6,6 +6,11 @@ Thus, while some of these are no doubt useful, we should not get too carried awa
 
 To potentially help the community create compatible designs that can be reused by others, there are some basic practices that might be useful. These are by no means perfect and are just documented here in case someone is wondering how to plan interfacing something else with these boards, for example.
 
+Since JST-XH connectors have 2.54mm pin distance, they are easy to solder by hand even if you are not super experienced, and they are readily available and also fit a male pin header if you are desprate, we thought we'll use them. The pin order is counted as follows:
+
+![image](https://user-images.githubusercontent.com/2587818/218126600-a1ea93e3-5cc1-46e3-87a0-fa269e2b25e6.png)
+
+
 ## Input devices
 
 Input devices | Connector | pins | 1 | 2 | 3 | 4 | 5 | 6
