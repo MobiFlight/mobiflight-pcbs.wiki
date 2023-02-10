@@ -1,12 +1,10 @@
-The philosophy of MobiFlight is to use readily available, affordable modules, enabling as many people as possible to build a home cockpit. With that in mind, we have created some "helper" circuit boards in the community. While these can be useful, generic modules are often the most economical way to get started and to expland your setup, as mass production of those learning modules enables pricing that are hard to match with a niche variant like one designed for home cockpit building only.
+The philosophy of MobiFlight is to use readily available, affordable modules, enabling as many people as possible to build a home cockpit. With that in mind, we have created some "helper" circuit boards in the community, available in this repository. While these can be useful, generic modules are often the most economical way to get started and to expand your setup, as mass produced modules' price is hard to match with a niche variant like one designed for home cockpit building only.
 
-Thus, while some of these are no doubt useful, we should not get too carried away with reinventing the "sim cards" of the past. Arduino Mega still will get you far, but if you are doing analog panels with stepper motors, for example, sometimes a stepper motor wiring "shield" can make life easier. So there is this balance to be mindful of.
+Thus, while some of these are no doubt useful, we should not get too carried away with reinventing the "sim cards" of the past. Arduino Mega still will get you far, but if you are doing analog panels with stepper motors, for example, sometimes a stepper motor wiring "shield" can make life easier. Same applies to the "cube adapter" that lets you experiment with MobiFlight without soldering.
 
 ## Wiring best practices
 
-To potentially help the community create compatible designs that can be reused by others, there are some basic practices that might be useful. These are by no means perfect and are just documented here in case someone is wondering how to plan interfacing something else with these boards, for example.
-
-Since JST-XH connectors have 2.54mm pin distance, they are easy to solder by hand even if you are not super experienced, and they are readily available and also fit a male pin header if you are desprate, we thought we'll use them. The pin order is counted as follows:
+Since JST-XH connectors have 2.54mm pin distance, they are easy to solder by hand even if you are not super experienced, and they are readily available and also fit a male pin header if needed, we thought we'll use them. The pin order is counted as follows:
 
 ![image](https://user-images.githubusercontent.com/2587818/218126600-a1ea93e3-5cc1-46e3-87a0-fa269e2b25e6.png)
 
