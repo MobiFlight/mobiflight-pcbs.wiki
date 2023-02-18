@@ -1,0 +1,26 @@
+# MobiFlight 737-style COM-radio assembly
+
+This tutorial gets you through the assembly of the [radio panel](https://shop.mobiflight.com/product/b737-radio-module) available at the MobiFlight shop. The radio design will be released as open hardware here on github, but I want to release the files as a [KiCad](https://www.kicad.org/) project, that is the leading open source circuit design program, with the hope of encouraging collaboration for improvements and also more community designs.
+
+### Before you start
+
+To assemble the radio, you need basic soldering skills, some patience, and a soldering iron and solder, possibly flux, a 3mm and 1,5mm allen key (hex) tools, and side cutters (or scissors, to cut the ziptie).
+
+![image](https://user-images.githubusercontent.com/2587818/219873702-aae9e5fa-9090-4cb8-a54c-bb7a222b3f08.png)
+
+### Contents of the kit
+
+The kit comes with a front panel for the radio in dark gray finish (RAL7024), which does match the real 737 RAL7011 well in practice. The panel itself is made of acrylic sheet, and It has a matte clearcoat to protect against scratches, but naturally sharp and hard objects can scratch it. The knobs and buttons are 3D printed with resin, which is painted and treated with similar clearcoat.
+
+To inspect your kit, you should have the following items:
+
+ 1. The panel and two dark acrylic rectangles intended for the "display windows" of the panel
+ 2. A white circuit board with leds and other components preinstalled
+ 3. Four 7-segment display modules of 3 digits each
+ 4. One large and two smaller 3D-printed black frames that work as light blockers for the backlighting leds
+ 5. One Arduino Pro Micro microcontroller module
+ 6. One dual rotary encoder and two matching knobs in gray
+ 7. Two button caps: One for the frequency swap button, and another for the "test" button
+ 8. Usb cable, 5 M3 hex screws, and a zip tie to use as a strain relief for the usb cable
+
+
