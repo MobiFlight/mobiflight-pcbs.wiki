@@ -92,3 +92,8 @@ The last things in the assembly are attaching the large black frame around the c
 Insert the USB cable to the arduino, and route it along the black line, making sure you don't cause any stress by pulling the cord. Lock the wire in place with the ziptie,
 
 ![image](https://user-images.githubusercontent.com/2587818/219957148-f9dc293b-9498-478e-9765-228dd8973f5f.png)
+
+![image](https://user-images.githubusercontent.com/2587818/219957675-e1304941-2e33-44ec-a598-82f24eee1371.png)
+
+Your Arduino should be already flashed with the MobiFlight firmware and it should show two seven segment displays, two encoders, three buttons and backlight pin. These can next be assigned to simulator functions, depending on your aircraft of choice.
+
