@@ -14,7 +14,7 @@ Since JST-XH connectors have 2.54mm pin distance, they are easy to solder by han
 Input devices | Connector | pins | 1 | 2 | 3 | 4 | 5 | 6
 -- | -- | -- | -- | -- | -- | -- | -- | --
 Button | JST-XH | 2 | GND | Data |   |   |   |  
-Encoder | JST-XH | 3 | GND | DataA | DataB | Button |   |  
+Encoder | JST-XH | 4 | GND | DataA | DataB | Button |   |  
 Potentiometer | JST-XH | 3 | GND | Data | VCC |   |   |  
 Shifter IN | JST-XH | 5 | GND | VCC | Latch | Clock | Data |  
 Multiplexer Chain | JST-XH | 6 | GND | VCC | S0 | S1 | S2 | S3
